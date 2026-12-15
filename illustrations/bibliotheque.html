@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bibliothèque d'illustrations — Objets de l'espace public</title>
+<style>
+  :root { --bg:#f8fafc; --card:#fff; --txt:#0f172a; --mut:#64748b; --bd:#e2e8f0; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif; background:var(--bg); color:var(--txt); }
+  header { padding:24px 16px 8px; text-align:center; }
+  h1 { font-size:1.4rem; margin:0 0 4px; }
+  p.sub { color:var(--mut); margin:0; font-size:.9rem; }
+  .bar { max-width:1100px; margin:16px auto; padding:0 16px; display:flex; gap:8px; flex-wrap:wrap; justify-content:center; }
+  .bar button { border:1px solid var(--bd); background:var(--card); border-radius:999px; padding:6px 12px; font-size:.8rem; cursor:pointer; }
+  .bar button.on { background:#0f172a; color:#fff; border-color:#0f172a; }
+  .grid { max-width:1100px; margin:0 auto 40px; padding:0 16px; display:grid; grid-template-columns:repeat(auto-fill,minmax(150px,1fr)); gap:12px; }
+  .card { background:var(--card); border:1px solid var(--bd); border-radius:12px; padding:14px 10px; text-align:center; }
+  .card img { width:64px; height:64px; }
+  .card .code { font-size:.7rem; color:var(--mut); font-family:monospace; }
+  .card .name { font-size:.8rem; line-height:1.25; margin-top:2px; }
+  .card .theme { display:inline-block; margin-top:6px; font-size:.65rem; color:#fff; border-radius:999px; padding:2px 8px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Bibliothèque d'illustrations</h1>
+  <p class="sub">184 objets de l'espace public — icônes SVG</p>
+</header>
+<div class="bar" id="themes"></div>
+<div class="grid" id="grid"></div>
+<script>
+fetch('../assets/icones/CODES.csv').then(r=>r.text()).then(t=>{
+  const rows=t.trim().split('\n').map(l=>l.split('|'));
+  const themes=[...new Set(rows.map(r=>r[2]))];
+  const bar=document.getElementById('themes');
+  const grid=document.getElementById('grid');
+  const col={};
+  function card(r){
+    const slug=r[1].toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,'-').replace(/^-+|-+$/g,'');
+    const d=document.createElement('div'); d.className='card'; d.dataset.theme=r[2];
+    d.innerHTML='<img loading="lazy" src="../assets/icones/'+slug+'.svg" alt=""><div class="code">'+r[0]+'</div><div class="name">'+r[1]+'</div><span class="theme" style="background:'+(col[r[2]]||'#6B7280')+'">'+r[2]+'</span>';
+    return d;
+  }
+  function show(f){
+    grid.innerHTML='';
+    rows.filter(r=>!f||r[2]===f).forEach(r=>grid.appendChild(card(r)));
+  }
+  const all=document.createElement('button'); all.textContent='Tous'; all.className='on';
+  all.onclick=()=>{show(null);[...bar.children].forEach(b=>b.classList.remove('on'));all.classList.add('on');};
+  bar.appendChild(all);
+  themes.forEach(th=>{
+    const b=document.createElement('button'); b.textContent=th;
+    b.onclick=()=>{show(th);[...bar.children].forEach(x=>x.classList.remove('on'));b.classList.add('on');};
+    bar.appendChild(b);
+  });
+  show(null);
+});
+</script>
+</body>
+</html>

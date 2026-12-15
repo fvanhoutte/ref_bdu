@@ -1,0 +1,76 @@
+# Schéma de données — Nomenclature objets espace public
+# Version : 1.2.0
+# 1 ligne = 1 objet ; les variantes sont des attributs.
+
+version: "1.2.0"
+objet:
+  identifiant:
+    code:
+      type: string
+      pattern: "^OEP-[0-9]{3}$"
+      obligatoire: true
+      description: "Code stable de l'objet (ex. OEP-041)"
+    objet:
+      type: string
+      obligatoire: true
+  classification:
+    famille_geobretagne:
+      type: string
+      obligatoire: true
+      description: "Famille GéoBretagne (ex. L – Voirie, M – Marquage au sol)"
+      niveau: 1
+    theme_fonctionnel:
+      type: string
+      obligatoire: true
+      description: "Thème fonctionnel transverse (ex. Mobilité, Réseau eau)"
+    regle_niveaux: "2 niveaux obligatoires (famille → objet) ; pas de 3e niveau"
+  geometrie:
+    type:
+      type: enumeration
+      valeurs: [Ponctuel, Linéaire, Surfacique]
+    echelle_saisie:
+      type: string
+      description: "Échelle et primitive de saisie (ex. Point, 1/500 à 1/2000)"
+  identification:
+    difficulte:
+      type: enumeration
+      valeurs: [Faible, Moyenne, Difficile, null]
+      description: "Difficulté d'identification sur le terrain"
+  description:
+    tag_osm_principal:
+      type: string
+      description: "Tag OpenStreetMap principal (ex. natural=tree)"
+    definition:
+      type: string
+      description: "Définition issue du CCTP ou du standard (usage interne)"
+    observation:
+      type: string
+      description: "Observation de relevé terrain, traces de fusion, points d'attention"
+
+attributs_variantes:
+  description: "Variantes portées en attributs, valeurs issues du vocabulaire RTGE"
+  exemples:
+    - matiere
+    - forme
+    - crosse
+    - nombre_volets
+    - reseau
+    - tactile_paving
+
+attribut_reseau:
+  champ: reseau
+  valeurs: [EP, EU, AEP, telecom, indetermine]
+  description: "Pour les tampons non marqués"
+
+regles_specifiques:
+  passage_pieton:
+    objet_unique: true
+    famille: "M – Marquage au sol"
+    note: "Zébrage levé en polygonale (CCTP 3.4.4) ; fusion des anciennes entrées, trace en Observation"
+  bande_eveil_vigilance:
+    objet_distinct: true
+    attribut_approche: "tactile_paving=yes"
+  bec_de_gargouille:
+    definition: "Coupure d'écoulement dans la bordure au pied de la descente EP"
+    distinct_de: [avaloir, abaissement_de_trottoir]
+    difficulte: Moyenne
