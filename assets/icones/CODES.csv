@@ -1,0 +1,184 @@
+OEP-001|Arbre isolé (feuillu ou conifère)|Espace vert
+OEP-002|Alignement d'arbres|Espace vert
+OEP-003|Haie|Espace vert
+OEP-004|Buisson / massif arbustif|Espace vert
+OEP-005|Arbuste en contenant|Espace vert
+OEP-006|Pelouse / gazon|Espace vert
+OEP-007|Bosquet|Espace vert
+OEP-008|Zone boisée|Espace vert
+OEP-009|Souche|Espace vert
+OEP-010|Bac à fleurs (démontable)|Espace vert
+OEP-011|Jardinière maçonnée|Espace vert
+OEP-012|Bouche d'arrosage|Espace vert
+OEP-013|Réseau d'arrosage (armoire, buse, robinet)|Espace vert
+OEP-014|Grille / protection d'arbre|Espace vert
+OEP-015|Arceau de protection|Mobilier
+OEP-016|Roche / affleurement rocheux|Espace vert
+OEP-017|Trottoir / passage piéton aménagé|Mobilité
+OEP-018|Chaussée|Mobilité
+OEP-019|Bordure au fil d'eau|Mobilité
+OEP-020|Ralentisseur / plateau surélevé|Mobilité
+OEP-021|Séparateur de voie cyclable|Mobilité
+OEP-022|Piste ou bande cyclable|Mobilité
+OEP-023|Type de revêtement de sol|Mobilité
+OEP-024|Limite de revêtement|Mobilité
+OEP-025|Place de stationnement|Mobilité
+OEP-026|Emplacement PMR|Accessibilité
+OEP-027|Îlot refuge / séparateur|Mobilité
+OEP-028|Escalier extérieur|Mobilité
+OEP-029|Rampe PMR|Accessibilité
+OEP-030|Bande d'éveil à la vigilance (podotactile)|Accessibilité
+OEP-031|Bande de guidage podotactile|Accessibilité
+OEP-032|Abaissement de trottoir / bateau|Accessibilité
+OEP-033|Feu piéton sonore|Accessibilité
+OEP-034|Potelet repérable à rupture de hauteur|Accessibilité
+OEP-035|Passerelle / pont|Mobilité
+OEP-036|Zone de rencontre / zone apaisée|Mobilité
+OEP-037|Horodateur / parcmètre|Mobilité
+OEP-038|Borne statio-minute|Mobilité
+OEP-039|Stationnement deux-roues motorisés|Mobilité
+OEP-040|Zone de livraison (marquage)|Mobilité
+OEP-041|Passage piéton|Mobilité
+OEP-042|Bande stop / cédez-le-passage (marquage)|Mobilité
+OEP-043|Zébra / chevrons (marquage)|Mobilité
+OEP-044|Flèches et symboles de marquage|Mobilité
+OEP-045|Ligne de rive / axe médian|Mobilité
+OEP-046|Zone de vitesse limitée|Mobilité
+OEP-047|Arrêt de bus / poteau d'arrêt|Mobilité
+OEP-048|Abribus|Mobilité
+OEP-049|Totem d'arrêt / borne d'appel taxi|Mobilité
+OEP-050|Abri vélo|Mobilité
+OEP-051|Arceaux / parking vélos|Mobilité
+OEP-052|Casier à vélos sécurisé|Mobilier
+OEP-053|Borne de recharge véhicules électriques|Mobilité
+OEP-054|Station vélos en libre-service|Mobilité
+OEP-055|Aire de covoiturage|Mobilité
+OEP-056|Rails tramway / voie ferrée|Mobilité
+OEP-057|Quai de gare / signal ferroviaire|Mobilité
+OEP-058|Passage à niveau|Mobilité
+OEP-059|Pile / culée de pont|Bâti
+OEP-060|Joint de dilatation de pont|Bâti
+OEP-061|Candélabre d'éclairage public|Éclairage
+OEP-062|Borne d'éclairage|Éclairage
+OEP-063|Pylône d'éclairage|Éclairage
+OEP-064|Applique / lampe murale (candélabre de façade)|Éclairage
+OEP-065|Armoire / coffret d'éclairage|Éclairage
+OEP-066|Support feu tricolore / feu piéton|Signalisation
+OEP-067|Panneau lumineux|Signalisation
+OEP-068|Boucle de détection|Signalisation
+OEP-069|Guirlande / ligne lumineuse|Éclairage
+OEP-070|Illuminations de fêtes (semi-permanentes)|Éclairage
+OEP-071|Panneau de danger / prescription|Signalisation
+OEP-072|Panneau directionnel|Signalisation
+OEP-073|Plaque d'adresse / panneau nom de rue|Signalisation
+OEP-074|Balise de jalonnement|Signalisation
+OEP-075|Poteau de signalisation temporaire|Signalisation
+OEP-076|Miroir de circulation|Signalisation
+OEP-077|Panneau à messages variables (PMV)|Signalisation
+OEP-078|Banc|Mobilier
+OEP-079|Corbeille / poubelle|Mobilier
+OEP-080|Conteneur à verre / déchets|Mobilier
+OEP-081|Borne fontaine|Mobilier
+OEP-082|Table de pique-nique|Mobilier
+OEP-083|Kiosque / préau|Mobilier
+OEP-084|Panneau d'information / plan de ville|Mobilier
+OEP-085|Panneau d'affichage publicitaire|Mobilier
+OEP-086|Colonne d'affichage / Morris|Mobilier
+OEP-087|Borne / potelet fixe|Mobilier
+OEP-088|Potelet amovible / borne escamotable|Mobilier
+OEP-089|Barrière de passage (amovible)|Mobilier
+OEP-090|Barrière de protection|Mobilier
+OEP-091|Bloc anti-intrusion|Mobilier
+OEP-092|Monument / statue / œuvre d'art|Mobilier
+OEP-093|Vitrine / devanture|Bâti
+OEP-094|Enseigne de magasin / signalétique commerciale|Bâti
+OEP-095|Gouttière / descente EP|Bâti
+OEP-096|Rondin de bois|Mobilier
+OEP-097|Poteau (bordure de trottoir)|Mobilier
+OEP-098|Mât (caméra, radar)|Mobilier
+OEP-099|Portique de limitation de hauteur|Mobilier
+OEP-100|Élévation du domaine public (sculpture, WC publics, radar au sol, amarrage)|Mobilier
+OEP-101|Main courante / rampe|Accessibilité
+OEP-102|Boîte aux lettres|Mobilier
+OEP-103|Défibrillateur|Mobilier
+OEP-104|Distributeur automatique|Mobilier
+OEP-105|Cendrier / corbeille à cendres|Mobilier
+OEP-106|Mât porte-drapeaux|Mobilier
+OEP-107|Terrasse de café (semi-permanente)|Mobilier
+OEP-108|Étal / stand de marché (semi-permanent)|Mobilier
+OEP-109|Kiosque saisonnier / guinguette (semi-permanent)|Mobilier
+OEP-110|Cuisine de rue / food truck (semi-permanent)|Mobilier
+OEP-111|Scène / estrade événementielle (semi-permanente)|Mobilier
+OEP-112|Toilettes publiques / sanisette|Mobilier
+OEP-113|Aire de service camping-cars|Mobilier
+OEP-114|Terrain de sport / city stade|Sport & loisirs
+OEP-115|Équipement sportif ponctuel (panier, cage de buts, filet, poteau rugby)|Sport & loisirs
+OEP-116|Aire de jeux enfants|Sport & loisirs
+OEP-117|Jeu d'enfant typé (toboggan, balançoire, toupie…)|Sport & loisirs
+OEP-118|Skatepark|Sport & loisirs
+OEP-119|Appareil de fitness extérieur|Sport & loisirs
+OEP-120|Boulodrome / terrain de pétanque|Sport & loisirs
+OEP-121|Pumptrack / piste BMX|Sport & loisirs
+OEP-122|Patinoire / équipement sportif saisonnier (semi-permanent)|Sport & loisirs
+OEP-123|Bâtiment / équipement public (pied de bâtiment)|Bâti
+OEP-124|Surplomb / auvent / porche|Bâti
+OEP-125|Seuil / ouverture de bâtiment|Bâti
+OEP-126|Soupirail / cour anglaise / grille d'aération|Bâti
+OEP-127|Pilier|Limites
+OEP-128|Muret / mur de soutènement|Bâti
+OEP-129|Mur de clôture|Limites
+OEP-130|Clôture en dur (panneaux opaques)|Limites
+OEP-131|Clôture légère / grillagée|Limites
+OEP-132|Grille sur mur|Limites
+OEP-133|Barrière / portillon|Limites
+OEP-134|Portail automatique|Limites
+OEP-135|Barriérage de chantier (semi-permanent)|Limites
+OEP-136|Structure démontable / tente événementielle (semi-permanente)|Limites
+OEP-137|Garde-corps / glissière|Limites
+OEP-138|Lisse métallique|Limites
+OEP-139|Borne de propriété|Limites
+OEP-140|Limite de propriété|Limites
+OEP-141|Limite de parcelle (cadastre)|Limites
+OEP-142|Bouche à clé|Réseau eau
+OEP-143|Bouche de lavage|Réseau eau
+OEP-144|Borne AEP / borne de puisage payante|Réseau eau
+OEP-145|Poteau incendie|Réseau eau
+OEP-146|Bouche incendie|Réseau eau
+OEP-147|Regard / tampon AEP|Réseau eau
+OEP-148|Puits|Réseau eau
+OEP-149|Forage / captage|Réseau eau
+OEP-150|Avaloir|Réseau eau
+OEP-151|Grille / tampon eau pluviale|Réseau eau
+OEP-152|Gargouille / bec / sabot|Réseau eau
+OEP-153|Caniveau de drainage|Réseau eau
+OEP-154|Fossé|Réseau eau
+OEP-155|Noue|Réseau eau
+OEP-156|Bassin tampon / rétention|Réseau eau
+OEP-157|Tampon / regard eau usée|Réseau eau
+OEP-158|Poteau électrique|Réseaux secs
+OEP-159|Armoire / coffret électrique|Réseaux secs
+OEP-160|Tampon / chambre électricité|Réseaux secs
+OEP-161|Poste de transformation|Réseaux secs
+OEP-162|Pylône électrique|Réseaux secs
+OEP-163|Armoire / borne télécom|Réseaux secs
+OEP-164|Poteau télécom / support ligne PTT|Réseaux secs
+OEP-165|Regard / chambre télécom|Réseaux secs
+OEP-166|Antenne / pylône télécom|Réseaux secs
+OEP-167|Tampon / poste gaz|Réseaux secs
+OEP-168|Tampon indéterminé / multi-réseau|Réseaux secs
+OEP-169|Borne géodésique / point de polygonation|Références
+OEP-170|Repère de nivellement|Références
+OEP-171|Talus (haut, bas, barbule)|Références
+OEP-172|Cours d'eau|Hydrographie
+OEP-173|Plan d'eau / mare / étang|Hydrographie
+OEP-174|Source|Hydrographie
+OEP-175|Canal|Hydrographie
+OEP-176|Fontaine / plan d'eau ornemental|Hydrographie
+OEP-177|Quai / appontement|Hydrographie
+OEP-178|Digue / brise-lames|Hydrographie
+OEP-179|Écluse|Hydrographie
+OEP-180|Objet ponctuel non identifié (à classer)|Hors thème
+OEP-181|Objet linéaire non identifié (à classer)|Hors thème
+OEP-182|Emprise non identifiée (à classer)|Hors thème
+OEP-183|Vestige / reliquat d'origine indéterminée|Hors thème
+OEP-184|Objet multi-réseau non qualifié|Hors thème
