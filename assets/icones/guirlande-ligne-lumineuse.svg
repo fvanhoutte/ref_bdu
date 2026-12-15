@@ -1,0 +1,6 @@
+OEP-069	guirlande-ligne-lumineuse	Guirlande / ligne lumineuse	Éclairage	✨	#EAB308	<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="Guirlande / ligne lumineuse">
+  <title>OEP-069 – Guirlande / ligne lumineuse</title>
+  <circle cx="50" cy="50" r="44" fill="#EAB308"/>
+  <text x="50" y="50" text-anchor="middle" dominant-baseline="central" font-size="44">✨</text>
+</svg>
+
