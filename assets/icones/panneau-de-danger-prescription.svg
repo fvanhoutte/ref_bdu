@@ -1,6 +1,1 @@
-OEP-071	panneau-de-danger-prescription	Panneau de danger / prescription	Signalisation	⚠️	#D97706	<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="Panneau de danger / prescription">
-  <title>OEP-071 – Panneau de danger / prescription</title>
-  <circle cx="50" cy="50" r="44" fill="#D97706"/>
-  <text x="50" y="50" text-anchor="middle" dominant-baseline="central" font-size="44">⚠️</text>
-</svg>
-
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="Panneau de danger / prescription"><title>OEP-071 - Panneau de danger / prescription</title><circle cx="50" cy="50" r="44" fill="#D97706"/><text x="50" y="50" text-anchor="middle" dominant-baseline="central" font-size="44">⚠️</text></svg>

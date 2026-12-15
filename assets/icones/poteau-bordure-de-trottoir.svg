@@ -1,6 +1,1 @@
-OEP-097	poteau-bordure-de-trottoir	Poteau (bordure de trottoir)	Mobilier	⚪	#7C3AED	<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="Poteau (bordure de trottoir)">
-  <title>OEP-097 – Poteau (bordure de trottoir)</title>
-  <circle cx="50" cy="50" r="44" fill="#7C3AED"/>
-  <text x="50" y="50" text-anchor="middle" dominant-baseline="central" font-size="44">⚪</text>
-</svg>
-
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="Poteau (bordure de trottoir)"><title>OEP-097 - Poteau (bordure de trottoir)</title><circle cx="50" cy="50" r="44" fill="#7C3AED"/><text x="50" y="50" text-anchor="middle" dominant-baseline="central" font-size="44">⚪</text></svg>

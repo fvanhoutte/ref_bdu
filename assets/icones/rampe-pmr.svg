@@ -1,6 +1,1 @@
-OEP-029	rampe-pmr	Rampe PMR	Accessibilité	♿	#059669	<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="Rampe PMR">
-  <title>OEP-029 – Rampe PMR</title>
-  <circle cx="50" cy="50" r="44" fill="#059669"/>
-  <text x="50" y="50" text-anchor="middle" dominant-baseline="central" font-size="44">♿</text>
-</svg>
-
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="Rampe PMR"><title>OEP-029 - Rampe PMR</title><circle cx="50" cy="50" r="44" fill="#059669"/><text x="50" y="50" text-anchor="middle" dominant-baseline="central" font-size="44">♿</text></svg>

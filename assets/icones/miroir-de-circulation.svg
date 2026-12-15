@@ -1,6 +1,1 @@
-OEP-076	miroir-de-circulation	Miroir de circulation	Signalisation	🪞	#D97706	<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="Miroir de circulation">
-  <title>OEP-076 – Miroir de circulation</title>
-  <circle cx="50" cy="50" r="44" fill="#D97706"/>
-  <text x="50" y="50" text-anchor="middle" dominant-baseline="central" font-size="44">🪞</text>
-</svg>
-
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="Miroir de circulation"><title>OEP-076 - Miroir de circulation</title><circle cx="50" cy="50" r="44" fill="#D97706"/><text x="50" y="50" text-anchor="middle" dominant-baseline="central" font-size="44">🪞</text></svg>
