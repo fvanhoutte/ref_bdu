@@ -1,184 +1,340 @@
-OEP-001|Arbre isolé (feuillu ou conifère)|Espace vert
-OEP-002|Alignement d'arbres|Espace vert
-OEP-003|Haie|Espace vert
-OEP-004|Buisson / massif arbustif|Espace vert
-OEP-005|Arbuste en contenant|Espace vert
-OEP-006|Pelouse / gazon|Espace vert
-OEP-007|Bosquet|Espace vert
-OEP-008|Zone boisée|Espace vert
-OEP-009|Souche|Espace vert
-OEP-010|Bac à fleurs (démontable)|Espace vert
-OEP-011|Jardinière maçonnée|Espace vert
-OEP-012|Bouche d'arrosage|Espace vert
-OEP-013|Réseau d'arrosage (armoire, buse, robinet)|Espace vert
-OEP-014|Grille / protection d'arbre|Espace vert
-OEP-015|Arceau de protection|Mobilier
-OEP-016|Roche / affleurement rocheux|Espace vert
-OEP-017|Trottoir / passage piéton aménagé|Mobilité
-OEP-018|Chaussée|Mobilité
-OEP-019|Bordure au fil d'eau|Mobilité
-OEP-020|Ralentisseur / plateau surélevé|Mobilité
-OEP-021|Séparateur de voie cyclable|Mobilité
-OEP-022|Piste ou bande cyclable|Mobilité
-OEP-023|Type de revêtement de sol|Mobilité
-OEP-024|Limite de revêtement|Mobilité
-OEP-025|Place de stationnement|Mobilité
-OEP-026|Emplacement PMR|Accessibilité
-OEP-027|Îlot refuge / séparateur|Mobilité
-OEP-028|Escalier extérieur|Mobilité
-OEP-029|Rampe PMR|Accessibilité
-OEP-030|Bande d'éveil à la vigilance (podotactile)|Accessibilité
-OEP-031|Bande de guidage podotactile|Accessibilité
-OEP-032|Abaissement de trottoir / bateau|Accessibilité
-OEP-033|Feu piéton sonore|Accessibilité
-OEP-034|Potelet repérable à rupture de hauteur|Accessibilité
-OEP-035|Passerelle / pont|Mobilité
-OEP-036|Zone de rencontre / zone apaisée|Mobilité
-OEP-037|Horodateur / parcmètre|Mobilité
-OEP-038|Borne statio-minute|Mobilité
-OEP-039|Stationnement deux-roues motorisés|Mobilité
-OEP-040|Zone de livraison (marquage)|Mobilité
-OEP-041|Passage piéton|Mobilité
-OEP-042|Bande stop / cédez-le-passage (marquage)|Mobilité
-OEP-043|Zébra / chevrons (marquage)|Mobilité
-OEP-044|Flèches et symboles de marquage|Mobilité
-OEP-045|Ligne de rive / axe médian|Mobilité
-OEP-046|Zone de vitesse limitée|Mobilité
-OEP-047|Arrêt de bus / poteau d'arrêt|Mobilité
-OEP-048|Abribus|Mobilité
-OEP-049|Totem d'arrêt / borne d'appel taxi|Mobilité
-OEP-050|Abri vélo|Mobilité
-OEP-051|Arceaux / parking vélos|Mobilité
-OEP-052|Casier à vélos sécurisé|Mobilier
-OEP-053|Borne de recharge véhicules électriques|Mobilité
-OEP-054|Station vélos en libre-service|Mobilité
-OEP-055|Aire de covoiturage|Mobilité
-OEP-056|Rails tramway / voie ferrée|Mobilité
-OEP-057|Quai de gare / signal ferroviaire|Mobilité
-OEP-058|Passage à niveau|Mobilité
-OEP-059|Pile / culée de pont|Bâti
-OEP-060|Joint de dilatation de pont|Bâti
-OEP-061|Candélabre d'éclairage public|Éclairage
-OEP-062|Borne d'éclairage|Éclairage
-OEP-063|Pylône d'éclairage|Éclairage
-OEP-064|Applique / lampe murale (candélabre de façade)|Éclairage
-OEP-065|Armoire / coffret d'éclairage|Éclairage
-OEP-066|Support feu tricolore / feu piéton|Signalisation
-OEP-067|Panneau lumineux|Signalisation
-OEP-068|Boucle de détection|Signalisation
-OEP-069|Guirlande / ligne lumineuse|Éclairage
-OEP-070|Illuminations de fêtes (semi-permanentes)|Éclairage
-OEP-071|Panneau de danger / prescription|Signalisation
-OEP-072|Panneau directionnel|Signalisation
-OEP-073|Plaque d'adresse / panneau nom de rue|Signalisation
-OEP-074|Balise de jalonnement|Signalisation
-OEP-075|Poteau de signalisation temporaire|Signalisation
-OEP-076|Miroir de circulation|Signalisation
-OEP-077|Panneau à messages variables (PMV)|Signalisation
-OEP-078|Banc|Mobilier
-OEP-079|Corbeille / poubelle|Mobilier
-OEP-080|Conteneur à verre / déchets|Mobilier
-OEP-081|Borne fontaine|Mobilier
-OEP-082|Table de pique-nique|Mobilier
-OEP-083|Kiosque / préau|Mobilier
-OEP-084|Panneau d'information / plan de ville|Mobilier
-OEP-085|Panneau d'affichage publicitaire|Mobilier
-OEP-086|Colonne d'affichage / Morris|Mobilier
-OEP-087|Borne / potelet fixe|Mobilier
-OEP-088|Potelet amovible / borne escamotable|Mobilier
-OEP-089|Barrière de passage (amovible)|Mobilier
-OEP-090|Barrière de protection|Mobilier
-OEP-091|Bloc anti-intrusion|Mobilier
-OEP-092|Monument / statue / œuvre d'art|Mobilier
-OEP-093|Vitrine / devanture|Bâti
-OEP-094|Enseigne de magasin / signalétique commerciale|Bâti
-OEP-095|Gouttière / descente EP|Bâti
-OEP-096|Rondin de bois|Mobilier
-OEP-097|Poteau (bordure de trottoir)|Mobilier
-OEP-098|Mât (caméra, radar)|Mobilier
-OEP-099|Portique de limitation de hauteur|Mobilier
-OEP-100|Élévation du domaine public (sculpture, WC publics, radar au sol, amarrage)|Mobilier
-OEP-101|Main courante / rampe|Accessibilité
-OEP-102|Boîte aux lettres|Mobilier
-OEP-103|Défibrillateur|Mobilier
-OEP-104|Distributeur automatique|Mobilier
-OEP-105|Cendrier / corbeille à cendres|Mobilier
-OEP-106|Mât porte-drapeaux|Mobilier
-OEP-107|Terrasse de café (semi-permanente)|Mobilier
-OEP-108|Étal / stand de marché (semi-permanent)|Mobilier
-OEP-109|Kiosque saisonnier / guinguette (semi-permanent)|Mobilier
-OEP-110|Cuisine de rue / food truck (semi-permanent)|Mobilier
-OEP-111|Scène / estrade événementielle (semi-permanente)|Mobilier
-OEP-112|Toilettes publiques / sanisette|Mobilier
-OEP-113|Aire de service camping-cars|Mobilier
-OEP-114|Terrain de sport / city stade|Sport & loisirs
-OEP-115|Équipement sportif ponctuel (panier, cage de buts, filet, poteau rugby)|Sport & loisirs
-OEP-116|Aire de jeux enfants|Sport & loisirs
-OEP-117|Jeu d'enfant typé (toboggan, balançoire, toupie…)|Sport & loisirs
-OEP-118|Skatepark|Sport & loisirs
-OEP-119|Appareil de fitness extérieur|Sport & loisirs
-OEP-120|Boulodrome / terrain de pétanque|Sport & loisirs
-OEP-121|Pumptrack / piste BMX|Sport & loisirs
-OEP-122|Patinoire / équipement sportif saisonnier (semi-permanent)|Sport & loisirs
-OEP-123|Bâtiment / équipement public (pied de bâtiment)|Bâti
-OEP-124|Surplomb / auvent / porche|Bâti
-OEP-125|Seuil / ouverture de bâtiment|Bâti
-OEP-126|Soupirail / cour anglaise / grille d'aération|Bâti
-OEP-127|Pilier|Limites
-OEP-128|Muret / mur de soutènement|Bâti
-OEP-129|Mur de clôture|Limites
-OEP-130|Clôture en dur (panneaux opaques)|Limites
-OEP-131|Clôture légère / grillagée|Limites
-OEP-132|Grille sur mur|Limites
-OEP-133|Barrière / portillon|Limites
-OEP-134|Portail automatique|Limites
-OEP-135|Barriérage de chantier (semi-permanent)|Limites
-OEP-136|Structure démontable / tente événementielle (semi-permanente)|Limites
-OEP-137|Garde-corps / glissière|Limites
-OEP-138|Lisse métallique|Limites
-OEP-139|Borne de propriété|Limites
-OEP-140|Limite de propriété|Limites
-OEP-141|Limite de parcelle (cadastre)|Limites
-OEP-142|Bouche à clé|Réseau eau
-OEP-143|Bouche de lavage|Réseau eau
-OEP-144|Borne AEP / borne de puisage payante|Réseau eau
-OEP-145|Poteau incendie|Réseau eau
-OEP-146|Bouche incendie|Réseau eau
-OEP-147|Regard / tampon AEP|Réseau eau
-OEP-148|Puits|Réseau eau
-OEP-149|Forage / captage|Réseau eau
-OEP-150|Avaloir|Réseau eau
-OEP-151|Grille / tampon eau pluviale|Réseau eau
-OEP-152|Gargouille / bec / sabot|Réseau eau
-OEP-153|Caniveau de drainage|Réseau eau
-OEP-154|Fossé|Réseau eau
-OEP-155|Noue|Réseau eau
-OEP-156|Bassin tampon / rétention|Réseau eau
-OEP-157|Tampon / regard eau usée|Réseau eau
-OEP-158|Poteau électrique|Réseaux secs
-OEP-159|Armoire / coffret électrique|Réseaux secs
-OEP-160|Tampon / chambre électricité|Réseaux secs
-OEP-161|Poste de transformation|Réseaux secs
-OEP-162|Pylône électrique|Réseaux secs
-OEP-163|Armoire / borne télécom|Réseaux secs
-OEP-164|Poteau télécom / support ligne PTT|Réseaux secs
-OEP-165|Regard / chambre télécom|Réseaux secs
-OEP-166|Antenne / pylône télécom|Réseaux secs
-OEP-167|Tampon / poste gaz|Réseaux secs
-OEP-168|Tampon indéterminé / multi-réseau|Réseaux secs
-OEP-169|Borne géodésique / point de polygonation|Références
-OEP-170|Repère de nivellement|Références
-OEP-171|Talus (haut, bas, barbule)|Références
-OEP-172|Cours d'eau|Hydrographie
-OEP-173|Plan d'eau / mare / étang|Hydrographie
-OEP-174|Source|Hydrographie
-OEP-175|Canal|Hydrographie
-OEP-176|Fontaine / plan d'eau ornemental|Hydrographie
-OEP-177|Quai / appontement|Hydrographie
-OEP-178|Digue / brise-lames|Hydrographie
-OEP-179|Écluse|Hydrographie
-OEP-180|Objet ponctuel non identifié (à classer)|Hors thème
-OEP-181|Objet linéaire non identifié (à classer)|Hors thème
-OEP-182|Emprise non identifiée (à classer)|Hors thème
-OEP-183|Vestige / reliquat d'origine indéterminée|Hors thème
-OEP-184|Objet multi-réseau non qualifié|Hors thème
+000-00|Objet non renseigné|Non identifié|000|000-00_objet-ponctuel-non-identifie-a-classer.svg|#d4d4d8
+001-00|Arbre|Espace vert|001|001-00_arbre.svg|#16a34a
+001-01|Arbre isolé (feuillu ou conifère)|Espace vert|001|001-01_arbre-isole-feuillu-ou-conifere.svg|#16a34a
+001-02|Arbres d'alignement|Espace vert|001|001-02_alignement-d-arbres.svg|#16a34a
+001-03|Souche|Espace vert|001|001-03_souche.svg|#16a34a
+001-99|Arbre (autre)|Espace vert|001|001-99_arbre-autre.svg|#16a34a
+002-00|Végétation|Espace vert|002|002-00_vegetation.svg|#16a34a
+002-01|Haie|Espace vert|002|002-01_haie.svg|#16a34a
+002-02|Massif arbustif|Espace vert|002|002-02_buisson-massif-arbustif.svg|#16a34a
+002-03|Massif fleuri / espace planté|Espace vert|002|002-03_massif-fleuri-espace-plante.svg|#16a34a
+002-04|Pelouse / gazon|Espace vert|002|002-04_pelouse-gazon.svg|#16a34a
+002-05|Bosquet|Espace vert|002|002-05_bosquet.svg|#16a34a
+002-06|Zone boisée|Espace vert|002|002-06_zone-boisee.svg|#16a34a
+002-99|Végétation (autre)|Espace vert|002|002-99_vegetation-autre.svg|#16a34a
+003-00|Bac / jardinière|Espace vert|003|003-00_bac-jardiniere.svg|#16a34a
+003-01|Bac à fleurs (démontable)|Espace vert|003|003-01_bac-a-fleurs-demontable.svg|#16a34a
+003-02|Jardinière maçonnée|Espace vert|003|003-02_jardiniere-maconnee.svg|#16a34a
+003-03|Arbuste en contenant|Espace vert|003|003-03_arbuste-en-contenant.svg|#16a34a
+003-99|Bac / jardinière (autre)|Espace vert|003|003-99_bac-jardiniere-autre.svg|#16a34a
+004-00|Relief / roche|Espace vert|004|004-00_relief-roche.svg|#16a34a
+004-01|Roche / affleurement rocheux|Espace vert|004|004-01_roche-affleurement-rocheux.svg|#16a34a
+004-02|Talus (haut, bas, barbule)|Références topographiques|004|004-02_talus-haut-bas-barbule.svg|#1e293b
+004-99|Talus (autre)|Espace vert|004|004-99_talus-autre.svg|#16a34a
+005-00|Arrosage|Espace vert|005|005-00_arrosage.svg|#16a34a
+005-01|Bouche d'arrosage|Espace vert|005|005-01_bouche-d-arrosage.svg|#16a34a
+005-02|Armoire, buse ou robinet d'arrosage|Espace vert|005|005-02_armoire-buse-ou-robinet-d-arrosage.svg|#16a34a
+005-99|Arrosage (autre)|Espace vert|005|005-99_arrosage-autre.svg|#16a34a
+006-00|Grille|Voirie et circulation|006|006-00_grille.svg|#2563eb
+006-01|Grille d'arbre / protection d'arbre|Espace vert|006|006-01_grille-d-arbre-protection-d-arbre.svg|#16a34a
+006-02|Grille de ventilation / aération|Bâti et ouvrages|006|006-02_grille-de-ventilation-aeration.svg|#a8a29e
+006-99|Grille (autre)|Voirie et circulation|006|006-99_grille-autre.svg|#2563eb
+007-00|Stationnement|Stationnement|007|007-00_stationnement.svg|#0ea5e9
+007-01|Stationnement libre|Stationnement|007|007-01_place-de-stationnement.svg|#0ea5e9
+007-02|Stationnement PMR|Stationnement|007|007-02_emplacement-pmr.svg|#0ea5e9
+007-03|Zone de livraison|Stationnement|007|007-03_zone-de-livraison-marquage.svg|#0ea5e9
+007-04|Stationnement réservé (autre usage)|Stationnement|007|007-04_stationnement-reserve-autre-usage.svg|#0ea5e9
+007-05|Stationnement deux-roues motorisés|Stationnement|007|007-05_stationnement-deux-roues-motorises.svg|#0ea5e9
+007-06|Aire de covoiturage|Stationnement|007|007-06_aire-de-covoiturage.svg|#0ea5e9
+007-99|Stationnement (autre)|Stationnement|007|007-99_stationnement-autre.svg|#0ea5e9
+008-00|Borne de stationnement|Stationnement|008|008-00_horodateur-parcmetre.svg|#0ea5e9
+008-01|Horodateur / parcmètre|Stationnement|008|008-01_horodateur-parcmetre.svg|#0ea5e9
+008-02|Borne statio-minute|Stationnement|008|008-02_borne-statio-minute.svg|#0ea5e9
+008-99|Borne de stationnement (autre)|Stationnement|008|008-99_borne-de-stationnement-autre.svg|#0ea5e9
+009-00|Contrôle d'accès|Stationnement|009|009-00_controle-d-acces.svg|#0ea5e9
+009-01|Borne d'entrée / sortie de parking|Stationnement|009|009-01_borne-d-entree-sortie-de-parking.svg|#0ea5e9
+009-02|Commande de borne escamotable|Stationnement|009|009-02_commande-de-borne-escamotable.svg|#0ea5e9
+009-99|Contrôle d'accès (autre)|Stationnement|009|009-99_controle-d-acces-autre.svg|#0ea5e9
+010-00|Arceau|Mobilier urbain|010|010-00_arceau.svg|#7c3aed
+010-01|Arceau de protection|Mobilier urbain|010|010-01_arceau-de-protection.svg|#7c3aed
+010-02|Arceau de stationnement vélo|Vélo|010|010-02_arceaux-parking-velos.svg|#2dd4bf
+010-99|Arceau (autre)|Mobilier urbain|010|010-99_arceau-autre.svg|#7c3aed
+011-00|Équipement vélo|Vélo|011|011-00_equipement-velo.svg|#2dd4bf
+011-01|Abri vélo|Vélo|011|011-01_abri-velo.svg|#2dd4bf
+011-02|Casier à vélos sécurisé|Vélo|011|011-02_casier-a-velos-securise.svg|#2dd4bf
+011-03|Station vélos en libre-service|Vélo|011|011-03_station-velos-en-libre-service.svg|#2dd4bf
+011-99|Autre|Vélo|011|011-99_autre.svg|#2dd4bf
+012-00|Borne de recharge|Stationnement|012|012-00_borne-de-recharge.svg|#0ea5e9
+012-01|Borne de recharge véhicule électrique|Stationnement|012|012-01_borne-de-recharge-vehicules-electriques.svg|#0ea5e9
+012-99|Équipement vélo (autre)|Stationnement|012|012-99_equipement-velo-autre.svg|#0ea5e9
+013-00|Marquage au sol|Voirie et circulation|013|013-00_marquage-au-sol.svg|#2563eb
+013-01|Passage piéton|Voirie et circulation|013|013-01_passage-pieton.svg|#2563eb
+013-02|Bande stop / cédez-le-passage|Voirie et circulation|013|013-02_bande-stop-cedez-le-passage-marquage.svg|#2563eb
+013-03|Zébra / chevrons|Voirie et circulation|013|013-03_zebra-chevrons.svg|#2563eb
+013-04|Flèches et symboles|Voirie et circulation|013|013-04_fleches-et-symboles-de-marquage.svg|#2563eb
+013-05|Ligne de rive / axe médian|Voirie et circulation|013|013-05_ligne-de-rive-axe-median.svg|#2563eb
+013-06|Marquage cyclable (sas vélo, traversée de piste)|Voirie et circulation|013|013-06_marquage-cyclable-sas-velo-traversee-de-piste.svg|#2563eb
+013-07|Marquage de zone (zone 30, zone de rencontre)|Voirie et circulation|013|013-07_marquage-de-zone-zone-30-zone-de-rencontre.svg|#2563eb
+013-08|Marquage d'arrêt de bus|Voirie et circulation|013|013-08_marquage-d-arret-de-bus.svg|#2563eb
+013-99|Marquage au sol (autre)|Voirie et circulation|013|013-99_marquage-au-sol-autre.svg|#2563eb
+014-00|Surface de circulation|Voirie et circulation|014|014-00_surface-de-circulation.svg|#2563eb
+014-01|Chaussée|Voirie et circulation|014|014-01_chaussee.svg|#2563eb
+014-02|Trottoir|Voirie et circulation|014|014-02_trottoir.svg|#2563eb
+014-99|Autre|Voirie et circulation|014|014-99_autre.svg|#2563eb
+015-00|Bordure|Voirie et circulation|015|015-00_bordure.svg|#2563eb
+015-01|Bordure au fil d'eau|Voirie et circulation|015|015-01_bordure-au-fil-d-eau.svg|#2563eb
+015-99|Surface de circulation (autre)|Voirie et circulation|015|015-99_surface-de-circulation-autre.svg|#2563eb
+016-00|Revêtement de sol|Voirie et circulation|016|016-00_revetement-de-sol.svg|#2563eb
+016-01|Type de revêtement|Voirie et circulation|016|016-01_type-de-revetement.svg|#2563eb
+016-02|Limite de revêtement|Voirie et circulation|016|016-02_limite-de-revetement.svg|#2563eb
+016-99|Revêtement de sol (autre)|Voirie et circulation|016|016-99_revetement-de-sol-autre.svg|#2563eb
+017-00|Séparateur / îlot|Voirie et circulation|017|017-00_separateur-ilot.svg|#2563eb
+017-01|Îlot refuge / séparateur central|Voirie et circulation|017|017-01_ilot-refuge-separateur-central.svg|#2563eb
+017-02|Séparateur de bande cyclable|Voirie et circulation|017|017-02_separateur-de-bande-cyclable.svg|#2563eb
+017-99|Séparateur / îlot (autre)|Voirie et circulation|017|017-99_separateur-ilot-autre.svg|#2563eb
+018-00|Aménagement cyclable|Voirie et circulation|018|018-00_amenagement-cyclable.svg|#2563eb
+018-01|Piste cyclable|Voirie et circulation|018|018-01_piste-cyclable.svg|#2563eb
+018-02|Bande cyclable|Voirie et circulation|018|018-02_bande-cyclable.svg|#2563eb
+018-99|Aménagement cyclable (autre)|Voirie et circulation|018|018-99_amenagement-cyclable-autre.svg|#2563eb
+019-00|Ralentisseur|Voirie et circulation|019|019-00_ralentisseur-plateau-sureleve.svg|#2563eb
+019-01|Dos d'âne|Voirie et circulation|019|019-01_ralentisseur-plateau-sureleve.svg|#2563eb
+019-02|Plateau surélevé|Voirie et circulation|019|019-02_ralentisseur-plateau-sureleve.svg|#2563eb
+019-03|Coussin berlinois|Voirie et circulation|019|019-03_ralentisseur-plateau-sureleve.svg|#2563eb
+019-99|Ralentisseur (autre)|Voirie et circulation|019|019-99_ralentisseur-plateau-sureleve.svg|#2563eb
+020-00|Zone réglementée|Voirie et circulation|020|020-00_zone-reglementee.svg|#2563eb
+020-01|Zone de rencontre / zone apaisée|Voirie et circulation|020|020-01_zone-de-rencontre-zone-apaisee.svg|#2563eb
+020-02|Zone de vitesse limitée|Voirie et circulation|020|020-02_zone-de-vitesse-limitee.svg|#2563eb
+020-99|Zone réglementée (autre)|Voirie et circulation|020|020-99_zone-reglementee-autre.svg|#2563eb
+021-00|Escalier / rampe|Voirie et circulation|021|021-00_escalier-rampe.svg|#2563eb
+021-01|Escalier extérieur|Voirie et circulation|021|021-01_escalier-exterieur.svg|#2563eb
+021-02|Rampe d'accès|Voirie et circulation|021|021-02_rampe-d-acces.svg|#2563eb
+021-03|Main courante|Accessibilité|021|021-03_main-courante.svg|#c026d3
+021-99|Escalier / rampe (autre)|Voirie et circulation|021|021-99_escalier-rampe-autre.svg|#2563eb
+022-00|Ouvrage d'art|Voirie et circulation|022|022-00_ouvrage-d-art.svg|#2563eb
+022-01|Passerelle / pont|Voirie et circulation|022|022-01_passerelle-pont.svg|#2563eb
+022-02|Pile / culée de pont|Bâti et ouvrages|022|022-02_pile-culee-de-pont.svg|#a8a29e
+022-03|Joint de dilatation de pont|Bâti et ouvrages|022|022-03_joint-de-dilatation-de-pont.svg|#a8a29e
+022-99|Ouvrage d'art (autre)|Voirie et circulation|022|022-99_ouvrage-d-art-autre.svg|#2563eb
+023-00|Voie ferrée / tramway|Transport collectif|023|023-00_voie-ferree-tramway.svg|#4f46e5
+023-01|Rails tramway / voie ferrée|Transport collectif|023|023-01_rails-tramway-voie-ferree.svg|#4f46e5
+023-02|Quai de gare / signal ferroviaire|Transport collectif|023|023-02_quai-de-gare-signal-ferroviaire.svg|#4f46e5
+023-03|Passage à niveau|Transport collectif|023|023-03_passage-a-niveau.svg|#4f46e5
+023-99|Voie ferrée / tramway (autre)|Transport collectif|023|023-99_voie-ferree-tramway-autre.svg|#4f46e5
+024-00|Arrêt de transport collectif|Transport collectif|024|024-00_arret-de-transport-collectif.svg|#4f46e5
+024-01|Poteau d'arrêt de bus|Transport collectif|024|024-01_arret-de-bus-poteau-d-arret.svg|#4f46e5
+024-02|Abribus|Transport collectif|024|024-02_abribus.svg|#4f46e5
+024-03|Totem d'arrêt / borne d'appel taxi|Transport collectif|024|024-03_totem-d-arret-borne-d-appel-taxi.svg|#4f46e5
+024-99|Arrêt de transport collectif (autre)|Transport collectif|024|024-99_arret-de-transport-collectif-autre.svg|#4f46e5
+025-00|Abaissé de trottoir|Voirie et circulation|025|025-00_abaisse-de-trottoir.svg|#2563eb
+025-01|Abaissé au droit d'une traversée piétonne|Voirie et circulation|025|025-01_abaissement-de-trottoir-bateau.svg|#2563eb
+025-02|Abaissé d'accès à une propriété (bateau)|Voirie et circulation|025|025-02_abaissement-de-trottoir-bateau.svg|#2563eb
+025-99|Abaissé de trottoir (autre)|Voirie et circulation|025|025-99_abaisse-de-trottoir-autre.svg|#2563eb
+026-00|Dispositif podotactile|Accessibilité|026|026-00_dispositif-podotactile.svg|#c026d3
+026-01|Bande d'éveil à la vigilance|Accessibilité|026|026-01_bande-de-guidage-podotactile.svg|#c026d3
+026-02|Bande de guidage|Accessibilité|026|026-02_bande-d-eveil-a-la-vigilance-podotactile.svg|#c026d3
+026-99|Dispositif podotactile (autre)|Accessibilité|026|026-99_dispositif-podotactile-autre.svg|#c026d3
+027-00|Panneau|Signalisation|027|027-00_panneau.svg|#d97706
+027-01|Panneau de danger|Signalisation|027|027-01_panneau-de-danger.svg|#d97706
+027-02|Panneau de prescription (interdiction, obligation)|Signalisation|027|027-02_panneau-de-danger-prescription.svg|#d97706
+027-03|Panneau d'indication (parking, services)|Signalisation|027|027-03_panneau-d-indication-parking-services.svg|#d97706
+027-04|Panneau de stationnement réservé|Signalisation|027|027-04_panneau-de-stationnement-reserve.svg|#d97706
+027-05|Panneau directionnel|Signalisation|027|027-05_panneau-directionnel.svg|#d97706
+027-06|Panneau d'information / plan de ville|Signalisation|027|027-06_panneau-d-information-plan-de-ville.svg|#d97706
+027-07|Plaque d'adresse / nom de rue|Signalisation|027|027-07_plaque-d-adresse-nom-de-rue.svg|#d97706
+027-08|Panneau lumineux|Signalisation|027|027-08_panneau-lumineux.svg|#d97706
+027-09|Panneau à messages variables (PMV)|Signalisation|027|027-09_panneau-a-messages-variables-pmv.svg|#d97706
+027-10|Support de signalisation temporaire|Signalisation|027|027-10_support-de-signalisation-temporaire.svg|#d97706
+027-99|Panneau (autre)|Signalisation|027|027-99_panneau-autre.svg|#d97706
+028-00|Feu / régulation|Signalisation|028|028-00_support-feu-tricolore-feu-pieton.svg|#d97706
+028-01|Feu tricolore (support)|Signalisation|028|028-01_support-feu-tricolore-feu-pieton.svg|#d97706
+028-02|Feu piéton (support)|Signalisation|028|028-02_support-feu-tricolore-feu-pieton.svg|#d97706
+028-03|Feu piéton sonore|Signalisation|028|028-03_support-feu-tricolore-feu-pieton.svg|#d97706
+028-04|Boucle de détection|Signalisation|028|028-04_boucle-de-detection.svg|#d97706
+028-99|Feu / régulation (autre)|Signalisation|028|028-99_feu-regulation-autre.svg|#d97706
+029-00|Balise|Signalisation|029|029-00_balise.svg|#d97706
+029-01|Balise de guidage (bord de chaussée)|Signalisation|029|029-01_balise-de-jalonnement.svg|#d97706
+029-02|Balise de divergent|Signalisation|029|029-02_balise-de-divergent.svg|#d97706
+029-03|Balise de présence de réseau gaz|Signalisation|029|029-03_balise-de-presence-de-reseau-gaz.svg|#d97706
+029-99|Balise (autre)|Signalisation|029|029-99_balise-autre.svg|#d97706
+030-00|Miroir de circulation|Signalisation|030|030-00_miroir-de-circulation.svg|#d97706
+030-01|Miroir de circulation|Signalisation|030|030-01_miroir-de-circulation.svg|#d97706
+030-99|Miroir de circulation (autre)|Signalisation|030|030-99_miroir-de-circulation-autre.svg|#d97706
+031-00|Poteau / borne|Mobilier urbain|031|031-00_poteau-borne.svg|#7c3aed
+031-01|Potelet / borne fixe|Mobilier urbain|031|031-01_borne-potelet-fixe.svg|#7c3aed
+031-02|Potelet amovible / borne escamotable|Mobilier urbain|031|031-02_potelet-amovible-borne-escamotable.svg|#7c3aed
+031-03|Potelet repérable à rupture de hauteur|Mobilier urbain|031|031-03_potelet-reperable-a-rupture-de-hauteur.svg|#7c3aed
+031-99|Poteau / borne (autre)|Mobilier urbain|031|031-99_poteau-borne-autre.svg|#7c3aed
+032-00|Mât|Mobilier urbain|032|032-00_mat.svg|#7c3aed
+032-01|Mât de caméra / radar|Mobilier urbain|032|032-01_mat-camera-radar.svg|#7c3aed
+032-02|Mât porte-drapeaux|Mobilier urbain|032|032-02_mat-porte-drapeaux.svg|#7c3aed
+032-99|Mât (autre)|Mobilier urbain|032|032-99_mat-autre.svg|#7c3aed
+033-00|Chaîne / lisse|Sécurité et protection|033|033-00_chaine-lisse.svg|#57534e
+033-01|Chaîne entre potelets|Sécurité et protection|033|033-01_chaine-entre-potelets.svg|#7c3aed
+033-02|Lisse métallique|Sécurité et protection|033|033-02_lisse-metallique.svg|#57534e
+033-99|Chaîne / lisse (autre)|Sécurité et protection|033|033-99_chaine-lisse-autre.svg|#57534e
+034-00|Bloc|Sécurité et protection|034|034-00_bloc.svg|#ef4444
+034-01|Bloc anti-intrusion / anti-stationnement|Sécurité et protection|034|034-01_bloc-anti-intrusion.svg|#ef4444
+034-99|Bloc (autre)|Sécurité et protection|034|034-99_bloc-autre.svg|#ef4444
+035-00|Barrière|Sécurité et protection|035|035-00_barriere.svg|#7c3aed
+035-01|Barrière de protection / guidage piéton|Sécurité et protection|035|035-01_barriere-de-protection.svg|#7c3aed
+035-02|Barrière amovible / de passage|Sécurité et protection|035|035-02_barriere-de-passage-amovible.svg|#7c3aed
+035-03|Barrière de parking / de contrôle d'accès|Sécurité et protection|035|035-03_barriere-de-parking-de-controle-d-acces.svg|#7c3aed
+035-04|Barrière fixe|Sécurité et protection|035|035-04_barriere-portillon.svg|#7c3aed
+035-05|Barriérage de chantier|Sécurité et protection|035|035-05_barrierage-de-chantier-semi-permanent.svg|#7c3aed
+035-06|Portique de limitation de hauteur|Sécurité et protection|035|035-06_portique-de-limitation-de-hauteur.svg|#ef4444
+035-99|Barrière (autre)|Sécurité et protection|035|035-99_barriere-autre.svg|#57534e
+036-00|Glissière / garde-corps|Sécurité et protection|036|036-00_glissiere-garde-corps.svg|#57534e
+036-01|Glissière de sécurité|Sécurité et protection|036|036-01_glissiere-de-securite.svg|#57534e
+036-02|Garde-corps anti-chute|Sécurité et protection|036|036-02_garde-corps-anti-chute.svg|#57534e
+036-99|Glissière / garde-corps (autre)|Sécurité et protection|036|036-99_glissiere-garde-corps-autre.svg|#57534e
+037-00|Portail / portillon|Sécurité et protection|037|037-00_portail-portillon.svg|#57534e
+037-01|Portail automatique|Sécurité et protection|037|037-01_portail-automatique.svg|#57534e
+037-02|Portillon|Sécurité et protection|037|037-02_barriere-portillon.svg|#57534e
+037-99|Portail / portillon (autre)|Sécurité et protection|037|037-99_portail-portillon-autre.svg|#57534e
+038-00|Mobilier de séjour|Mobilier urbain|038|038-00_mobilier-de-sejour.svg|#7c3aed
+038-01|Banc|Mobilier urbain|038|038-01_banc.svg|#7c3aed
+038-02|Table de pique-nique|Mobilier urbain|038|038-02_table-de-pique-nique.svg|#7c3aed
+038-03|Kiosque / préau|Mobilier urbain|038|038-03_kiosque-preau.svg|#7c3aed
+038-99|Mobilier de séjour (autre)|Mobilier urbain|038|038-99_mobilier-de-sejour-autre.svg|#7c3aed
+039-00|Collecte de déchets|Mobilier urbain|039|039-00_collecte-de-dechets.svg|#7c3aed
+039-01|Corbeille / poubelle|Mobilier urbain|039|039-01_corbeille-poubelle.svg|#7c3aed
+039-02|Conteneur à verre / déchets|Mobilier urbain|039|039-02_conteneur-a-verre-dechets.svg|#7c3aed
+039-03|Cendrier|Mobilier urbain|039|039-03_cendrier-corbeille-a-cendres.svg|#7c3aed
+039-99|Collecte de déchets (autre)|Mobilier urbain|039|039-99_collecte-de-dechets-autre.svg|#7c3aed
+040-00|Affichage|Mobilier urbain|040|040-00_affichage.svg|#7c3aed
+040-01|Panneau d'affichage publicitaire|Mobilier urbain|040|040-01_panneau-d-affichage-publicitaire.svg|#7c3aed
+040-02|Colonne d'affichage (Morris)|Mobilier urbain|040|040-02_colonne-d-affichage-morris.svg|#7c3aed
+040-99|Affichage (autre)|Mobilier urbain|040|040-99_affichage-autre.svg|#7c3aed
+041-00|Fontaine / point d'eau|Mobilier urbain|041|041-00_fontaine-point-d-eau.svg|#7c3aed
+041-01|Borne fontaine|Mobilier urbain|041|041-01_borne-fontaine.svg|#7c3aed
+041-02|Fontaine / plan d'eau ornemental|Mobilier urbain|041|041-02_fontaine-plan-d-eau-ornemental.svg|#7c3aed
+041-99|Fontaine / point d'eau (autre)|Mobilier urbain|041|041-99_fontaine-point-d-eau-autre.svg|#7c3aed
+042-00|Œuvre d'art / monument|Mobilier urbain|042|042-00_oeuvre-d-art-monument.svg|#7c3aed
+042-01|Monument / statue / œuvre d'art|Mobilier urbain|042|042-01_monument-statue-oeuvre-d-art.svg|#7c3aed
+042-99|Œuvre d'art / monument (autre)|Mobilier urbain|042|042-99_oeuvre-d-art-monument-autre.svg|#7c3aed
+043-00|Équipement public|Mobilier urbain|043|043-00_equipement-public.svg|#7c3aed
+043-01|Boîte aux lettres|Mobilier urbain|043|043-01_boite-aux-lettres.svg|#7c3aed
+043-02|Défibrillateur|Mobilier urbain|043|043-02_defibrillateur.svg|#7c3aed
+043-03|Distributeur automatique|Mobilier urbain|043|043-03_distributeur-automatique.svg|#7c3aed
+043-04|Toilettes publiques / sanisette|Mobilier urbain|043|043-04_toilettes-publiques-sanisette.svg|#7c3aed
+043-05|Aire de service camping-cars|Mobilier urbain|043|043-05_aire-de-service-camping-cars.svg|#7c3aed
+043-99|Équipement public (autre)|Mobilier urbain|043|043-99_equipement-public-autre.svg|#7c3aed
+044-00|Occupation temporaire|Occupation temporaire|044|044-00_occupation-temporaire.svg|#a3e635
+044-01|Terrasse de café|Occupation temporaire|044|044-01_terrasse-de-cafe-semi-permanente.svg|#a3e635
+044-02|Étal / stand de marché|Occupation temporaire|044|044-02_etal-stand-de-marche.svg|#a3e635
+044-03|Kiosque saisonnier / guinguette|Occupation temporaire|044|044-03_kiosque-saisonnier-guinguette.svg|#a3e635
+044-04|Cuisine de rue / food truck|Occupation temporaire|044|044-04_cuisine-de-rue-food-truck.svg|#a3e635
+044-05|Scène / estrade événementielle|Occupation temporaire|044|044-05_scene-estrade-evenementielle.svg|#a3e635
+044-06|Structure démontable / tente événementielle|Occupation temporaire|044|044-06_structure-demontable-tente-evenementielle.svg|#a3e635
+044-99|Occupation temporaire (autre)|Occupation temporaire|044|044-99_occupation-temporaire-autre.svg|#a3e635
+045-00|Éclairage|Éclairage|045|045-00_eclairage.svg|#eab308
+045-01|Candélabre|Éclairage|045|045-01_candelabre-d-eclairage-public.svg|#eab308
+045-02|Pylône d'éclairage|Éclairage|045|045-02_pylone-d-eclairage.svg|#eab308
+045-03|Borne d'éclairage|Éclairage|045|045-03_borne-d-eclairage.svg|#eab308
+045-04|Applique / lampe murale|Éclairage|045|045-04_applique-lampe-murale-candelabre-de-facade.svg|#eab308
+045-05|Guirlande / ligne lumineuse|Éclairage|045|045-05_guirlande-ligne-lumineuse.svg|#eab308
+045-06|Illuminations de fêtes|Éclairage|045|045-06_illuminations-de-fetes.svg|#eab308
+045-99|Éclairage (autre)|Éclairage|045|045-99_eclairage-autre.svg|#eab308
+046-00|Aire / jeu d'enfants|Sport et loisirs|046|046-00_aire-jeu-d-enfants.svg|#f97316
+046-01|Aire de jeux enfants|Sport et loisirs|046|046-01_aire-de-jeux-enfants.svg|#f97316
+046-02|Jeu d'enfant (toboggan, balançoire...)|Sport et loisirs|046|046-02_jeu-d-enfant-type-toboggan-balancoire-toupie.svg|#f97316
+046-99|Aire / jeu d'enfants (autre)|Sport et loisirs|046|046-99_aire-jeu-d-enfants-autre.svg|#f97316
+047-00|Équipement sportif|Sport et loisirs|047|047-00_equipement-sportif.svg|#f97316
+047-01|Terrain de sport / city stade|Sport et loisirs|047|047-01_terrain-de-sport-city-stade.svg|#f97316
+047-02|Équipement sportif ponctuel|Sport et loisirs|047|047-02_equipement-sportif-ponctuel.svg|#f97316
+047-03|Skatepark|Sport et loisirs|047|047-03_skatepark.svg|#f97316
+047-04|Fitness extérieur|Sport et loisirs|047|047-04_appareil-de-fitness-exterieur.svg|#f97316
+047-05|Boulodrome|Sport et loisirs|047|047-05_boulodrome-terrain-de-petanque.svg|#f97316
+047-06|Pumptrack / piste BMX|Sport et loisirs|047|047-06_pumptrack-piste-bmx.svg|#f97316
+047-07|Patinoire / équipement saisonnier|Sport et loisirs|047|047-07_patinoire-equipement-saisonnier.svg|#f97316
+047-99|Équipement sportif (autre)|Sport et loisirs|047|047-99_equipement-sportif-autre.svg|#f97316
+048-00|Clôture|Limites et clôtures|048|048-00_cloture.svg|#57534e
+048-01|Clôture en dur (panneaux opaques)|Limites et clôtures|048|048-01_cloture-en-dur-panneaux-opaques.svg|#57534e
+048-02|Clôture légère / grillagée|Limites et clôtures|048|048-02_cloture-legere-grillagee.svg|#57534e
+048-03|Grille sur mur|Limites et clôtures|048|048-03_grille-sur-mur.svg|#57534e
+048-04|Pilier|Limites et clôtures|048|048-04_pilier.svg|#57534e
+048-99|Clôture (autre)|Limites et clôtures|048|048-99_cloture-autre.svg|#57534e
+049-00|Mur / muret|Limites et clôtures|049|049-00_mur-muret.svg|#57534e
+049-01|Mur de clôture|Limites et clôtures|049|049-01_mur-de-cloture.svg|#57534e
+049-02|Muret|Limites et clôtures|049|049-02_muret.svg|#57534e
+049-03|Mur de soutènement|Limites et clôtures|049|049-03_mur-de-soutenement.svg|#57534e
+049-99|Mur / muret (autre)|Limites et clôtures|049|049-99_mur-muret-autre.svg|#57534e
+050-00|Limite foncière|Limites et clôtures|050|050-00_limite-fonciere.svg|#57534e
+050-01|Borne de propriété|Limites et clôtures|050|050-01_borne-de-propriete.svg|#57534e
+050-02|Limite de propriété|Limites et clôtures|050|050-02_limite-de-propriete.svg|#57534e
+050-03|Limite de parcelle (cadastre)|Limites et clôtures|050|050-03_limite-de-parcelle-cadastre.svg|#57534e
+050-99|Limite foncière (autre)|Limites et clôtures|050|050-99_limite-fonciere-autre.svg|#57534e
+051-00|Bâtiment (pied de bâtiment)|Bâti et ouvrages|051|051-00_batiment-pied-de-batiment.svg|#a8a29e
+051-01|Pied de bâtiment / équipement public|Bâti et ouvrages|051|051-01_batiment-equipement-public-pied-de-batiment.svg|#a8a29e
+051-02|Seuil / ouverture de bâtiment|Bâti et ouvrages|051|051-02_seuil-ouverture-de-batiment.svg|#a8a29e
+051-03|Surplomb / auvent / porche|Bâti et ouvrages|051|051-03_surplomb-auvent-porche.svg|#a8a29e
+051-04|Devanture / vitrine|Bâti et ouvrages|051|051-04_devanture-vitrine.svg|#a8a29e
+051-05|Enseigne / signalétique commerciale|Bâti et ouvrages|051|051-05_enseigne-signaletique-commerciale.svg|#a8a29e
+051-06|Gouttière / descente EP|Bâti et ouvrages|051|051-06_gouttiere-descente-ep.svg|#a8a29e
+051-07|Soupirail / cour anglaise|Bâti et ouvrages|051|051-07_soupirail-cour-anglaise.svg|#a8a29e
+051-99|Bâtiment (pied de bâtiment) (autre)|Bâti et ouvrages|051|051-99_batiment-pied-de-batiment-autre.svg|#a8a29e
+052-00|Regard / tampon|Réseau indéterminé|052|052-00_regard-tampon.svg|#6b7280
+052-01|Regard / tampon eau pluviale|Eaux pluviales|052|052-01_regard-tampon-eau-pluviale.svg|#0891b2
+052-02|Regard / tampon eaux usées|Assainissement|052|052-02_regard-tampon-eaux-usees.svg|#92400e
+052-03|Regard / tampon eau potable|Eau potable|052|052-03_regard-tampon-eau-potable.svg|#0369a1
+052-04|Regard / tampon électricité|Électricité|052|052-04_regard-tampon-electricite.svg|#991b1b
+052-05|Regard / chambre télécom|Télécommunications|052|052-05_regard-chambre-telecom.svg|#059669
+052-06|Regard / tampon gaz|Gaz|052|052-06_regard-tampon-gaz.svg|#ca8a04
+052-99|Regard / tampon (autre)|Réseau indéterminé|052|052-99_regard-tampon-autre.svg|#6b7280
+053-00|Avaloir|Eaux pluviales|053|053-00_avaloir.svg|#0891b2
+053-01|Avaloir à grille|Eaux pluviales|053|053-01_avaloir.svg|#0891b2
+053-02|Avaloir à bouche latérale|Eaux pluviales|053|053-02_avaloir.svg|#0891b2
+053-03|Avaloir mixte (grille + bouche latérale)|Eaux pluviales|053|053-03_avaloir.svg|#0891b2
+053-99|Avaloir (autre)|Eaux pluviales|053|053-99_avaloir-autre.svg|#0891b2
+054-00|Gargouille / bec / sabot|Eaux pluviales|054|054-00_gargouille-bec-sabot.svg|#0891b2
+054-01|Bec|Eaux pluviales|054|054-01_gargouille-bec-sabot.svg|#0891b2
+054-99|Gargouille / bec / sabot (autre)|Eaux pluviales|054|054-99_gargouille-bec-sabot-autre.svg|#0891b2
+055-00|Caniveau / fossé / noue|Eaux pluviales|055|055-00_caniveau-fosse-noue.svg|#0891b2
+055-01|Caniveau de drainage|Eaux pluviales|055|055-01_caniveau-de-drainage.svg|#0891b2
+055-02|Fossé|Eaux pluviales|055|055-02_fosse.svg|#0891b2
+055-03|Noue|Eaux pluviales|055|055-03_noue.svg|#0891b2
+055-99|Autre|Eaux pluviales|055|055-99_autre.svg|#0891b2
+056-00|Bassin|Eaux pluviales|056|056-00_bassin.svg|#0891b2
+056-01|Bassin tampon / rétention|Eaux pluviales|056|056-01_bassin-tampon-retention.svg|#0891b2
+056-99|Caniveau / fossé / noue (autre)|Eaux pluviales|056|056-99_caniveau-fosse-noue-autre.svg|#0891b2
+057-00|Bouche / borne d'eau|Eau potable|057|057-00_bouche-borne-d-eau.svg|#0369a1
+057-01|Bouche à clé|Eau potable|057|057-01_bouche-a-cle.svg|#0369a1
+057-02|Bouche de lavage|Eau potable|057|057-02_bouche-de-lavage.svg|#0369a1
+057-03|Borne AEP / puisage payant|Eau potable|057|057-03_borne-aep-borne-de-puisage-payante.svg|#0369a1
+057-99|Bouche / borne d'eau (autre)|Eau potable|057|057-99_bouche-borne-d-eau-autre.svg|#0369a1
+058-00|Défense incendie|Défense incendie|058|058-00_defense-incendie.svg|#be123c
+058-01|Poteau incendie|Défense incendie|058|058-01_poteau-incendie.svg|#be123c
+058-02|Bouche incendie|Défense incendie|058|058-02_bouche-incendie.svg|#be123c
+058-99|Défense incendie (autre)|Défense incendie|058|058-99_defense-incendie-autre.svg|#be123c
+059-00|Puits / forage|Eau potable|059|059-00_puits-forage.svg|#0369a1
+059-01|Puits|Eau potable|059|059-01_puits.svg|#0369a1
+059-02|Forage / captage|Eau potable|059|059-02_forage-captage.svg|#0369a1
+059-99|Puits / forage (autre)|Eau potable|059|059-99_puits-forage-autre.svg|#0369a1
+060-00|Support de ligne aérienne|Réseau indéterminé|060|060-00_support-de-ligne-aerienne.svg|#6b7280
+060-01|Poteau électrique|Électricité|060|060-01_poteau-electrique.svg|#991b1b
+060-02|Pylône électrique|Électricité|060|060-02_pylone-electrique.svg|#991b1b
+060-03|Poteau télécom / support de ligne|Télécommunications|060|060-03_poteau-telecom-support-de-ligne.svg|#059669
+060-04|Antenne / pylône télécom|Télécommunications|060|060-04_antenne-pylone-telecom.svg|#059669
+060-99|Support de ligne aérienne (autre)|Réseau indéterminé|060|060-99_support-de-ligne-aerienne-autre.svg|#6b7280
+061-00|Poste technique|Réseau indéterminé|061|061-00_poste-technique.svg|#6b7280
+061-01|Poste de transformation électrique|Électricité|061|061-01_poste-de-transformation.svg|#991b1b
+061-02|Poste de détente gaz|Gaz|061|061-02_poste-de-detente-gaz.svg|#ca8a04
+061-99|Poste technique (autre)|Réseau indéterminé|061|061-99_poste-technique-autre.svg|#6b7280
+062-00|Armoire / coffret|Réseau indéterminé|062|062-00_armoire-coffret.svg|#6b7280
+062-01|Armoire / coffret d'éclairage|Éclairage|062|062-01_armoire-coffret-d-eclairage.svg|#eab308
+062-02|Armoire / coffret électrique|Électricité|062|062-02_armoire-coffret-electrique.svg|#991b1b
+062-03|Armoire / borne télécom|Télécommunications|062|062-03_armoire-borne-telecom.svg|#059669
+062-99|Armoire / coffret (autre)|Réseau indéterminé|062|062-99_armoire-coffret-autre.svg|#6b7280
+063-00|Repère topographique|Références topographiques|063|063-00_repere-topographique.svg|#1e293b
+063-01|Borne géodésique / point de polygonation|Références topographiques|063|063-01_borne-geodesique-point-de-polygonation.svg|#1e293b
+063-02|Repère de nivellement|Références topographiques|063|063-02_repere-de-nivellement.svg|#1e293b
+063-99|Repère topographique (autre)|Références topographiques|063|063-99_repere-topographique-autre.svg|#1e293b
+064-00|Cours d'eau / plan d'eau|Hydrographie|064|064-00_cours-d-eau-plan-d-eau.svg|#06b6d4
+064-01|Cours d'eau|Hydrographie|064|064-01_cours-d-eau.svg|#06b6d4
+064-02|Plan d'eau / mare / étang|Hydrographie|064|064-02_plan-d-eau-mare-etang.svg|#06b6d4
+064-03|Source|Hydrographie|064|064-03_source.svg|#06b6d4
+064-04|Canal|Hydrographie|064|064-04_canal.svg|#06b6d4
+064-99|Cours d'eau / plan d'eau (autre)|Hydrographie|064|064-99_cours-d-eau-plan-d-eau-autre.svg|#06b6d4
+065-00|Ouvrage fluvial|Hydrographie|065|065-00_ouvrage-fluvial.svg|#06b6d4
+065-01|Quai / appontement|Hydrographie|065|065-01_quai-appontement.svg|#06b6d4
+065-02|Digue / brise-lames|Hydrographie|065|065-02_digue-brise-lames.svg|#06b6d4
+065-03|Écluse|Hydrographie|065|065-03_ecluse.svg|#06b6d4
+065-99|Ouvrage fluvial (autre)|Hydrographie|065|065-99_ouvrage-fluvial-autre.svg|#06b6d4
+066-00|Objet non identifié|Non identifié|066|066-00_objet-non-identifie.svg|#d4d4d8
+066-01|Objet ponctuel à classer|Non identifié|066|066-01_objet-ponctuel-a-classer.svg|#d4d4d8
+066-02|Objet linéaire à classer|Non identifié|066|066-02_objet-lineaire-a-classer.svg|#d4d4d8
+066-03|Emprise à classer|Non identifié|066|066-03_emprise-a-classer.svg|#d4d4d8
+066-04|Vestige / reliquat d'origine indéterminée|Non identifié|066|066-04_vestige-reliquat-d-origine-indeterminee.svg|#d4d4d8
+066-05|Objet multi-réseau non qualifié|Non identifié|066|066-05_objet-multi-reseau-non-qualifie.svg|#d4d4d8
+066-99|Objet non identifié (autre)|Non identifié|066|066-99_objet-non-identifie-autre.svg|#d4d4d8
+999-00|Autre objet (hors nomenclature)|Non identifié|999|999-00_objet-ponctuel-non-identifie-a-classer.svg|#d4d4d8

@@ -1,76 +1,56 @@
 # Schéma de données — Nomenclature objets espace public
-# Version : 1.2.0
-# 1 ligne = 1 objet ; les variantes sont des attributs.
+# Version : 2.0.0 (codes hiérarchiques, symboles partagés)
 
-version: "1.2.0"
+version: "2.0.0"
+
 objet:
-  identifiant:
-    code:
-      type: string
-      pattern: "^OEP-[0-9]{3}$"
-      obligatoire: true
-      description: "Code stable de l'objet (ex. OEP-041)"
-    objet:
-      type: string
-      obligatoire: true
-  classification:
-    famille_geobretagne:
-      type: string
-      obligatoire: true
-      description: "Famille GéoBretagne (ex. L – Voirie, M – Marquage au sol)"
-      niveau: 1
-    theme_fonctionnel:
-      type: string
-      obligatoire: true
-      description: "Thème fonctionnel transverse (ex. Mobilité, Réseau eau)"
-    regle_niveaux: "2 niveaux obligatoires (famille → objet) ; pas de 3e niveau"
+  code:
+    type: string
+    pattern: "^[0-9]{3}-[0-9]{2}$|^999-00$"
+    obligatoire: true
+    structure:
+      niveau1: "NNN : famille (ex. 013 = Marquage au sol)"
+      niveau2: "XX : objet (00 = famille sans précision ; 99 = autre)"
+  libelle: {type: string, obligatoire: true}
+  theme_principal:
+    type: string
+    obligatoire: true
+    description: "Famille fonctionnelle principale (ex. Voirie et circulation, Espace vert)"
+  theme_secondaire:
+    type: string
+    description: "Thème transverse secondaire (ex. Accessibilité, Vélo)"
   geometrie:
-    type:
-      type: enumeration
-      valeurs: [Ponctuel, Linéaire, Surfacique]
-    echelle_saisie:
-      type: string
-      description: "Échelle et primitive de saisie (ex. Point, 1/500 à 1/2000)"
-  identification:
-    difficulte:
-      type: enumeration
-      valeurs: [Faible, Moyenne, Difficile, null]
-      description: "Difficulté d'identification sur le terrain"
-  description:
-    tag_osm_principal:
-      type: string
-      description: "Tag OpenStreetMap principal (ex. natural=tree)"
-    definition:
-      type: string
-      description: "Définition issue du CCTP ou du standard (usage interne)"
-    observation:
-      type: string
-      description: "Observation de relevé terrain, traces de fusion, points d'attention"
+    type: enumeration
+    valeurs: [point, ligne, surface, variable]
+  anciens_codes:
+    type: string
+    description: "Codes OEP-XXX de la v1 d'origine ; séparés par ';' si plusieurs"
+  conditions_identification:
+    type: string
+    description: "Règles de distinction et points d'attention pour le levé"
+  symbole:
+    type: string
+    pattern: "^[0-9]{3}$"
+    description: "Pictogramme partagé (000-066, 999) ; fichier assets/symboles/symbole-<NNN>.svg"
+  symbole_v1:
+    type: string
+    description: "Nom d'icône hérité de la v1, utilisé comme slug du fichier si renseigné"
+  color:
+    type: string
+    pattern: "^#[0-9a-f]{6}$"
+    description: "Couleur de l'objet (remplissage de l'icône et de la carte)"
+  color_line: {type: string, pattern: "^#[0-9a-f]{6}$"}
+  statut:
+    type: enumeration
+    valeurs: [actif]
 
-attributs_variantes:
-  description: "Variantes portées en attributs, valeurs issues du vocabulaire RTGE"
-  exemples:
-    - matiere
-    - forme
-    - crosse
-    - nombre_volets
-    - reseau
-    - tactile_paving
+fichiers:
+  icone_objet: "assets/icones/<CODE>_<slug>.svg"
+  symbole_base: "assets/symboles/symbole-<NNN>.svg"
+  correspondance: "assets/icones/CODES.csv (CODE|LIBELLE|THEME|SYMBOLE|FICHIER|COULEUR)"
 
-attribut_reseau:
-  champ: reseau
-  valeurs: [EP, EU, AEP, telecom, indetermine]
-  description: "Pour les tampons non marqués"
-
-regles_specifiques:
-  passage_pieton:
-    objet_unique: true
-    famille: "M – Marquage au sol"
-    note: "Zébrage levé en polygonale (CCTP 3.4.4) ; fusion des anciennes entrées, trace en Observation"
-  bande_eveil_vigilance:
-    objet_distinct: true
-    attribut_approche: "tactile_paving=yes"
-  bec_de_gargouille:
-    definition: "Coupure d'écoulement dans la bordure au pied de la descente EP"
-    distinct_de: [avaloir, abaissement_de_trottoir]
-    difficulte: Moyenne
+regles:
+  - "2 niveaux : famille NNN → objet XX ; pas de 3e niveau"
+  - "-00 = famille non précisée ; -99 = autre (décrire en observation)"
+  - "999-00 = objet hors nomenclature (alimente les évolutions)"
+  - "ne pas deviner un objet non identifiable : utiliser 000-00 ou 066-0x"
